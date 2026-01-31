@@ -1,0 +1,14 @@
+{
+    "name": "ai-engine",
+    "version": "1.0.0",
+    "description": "AI Strategy Engine for Gladiator Factory",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "node test.js",
+        "simulate": "node simulator/battleSimulator.js"
+    },
+    "dependencies": {
+        "openai": "^4.20.0"
+    }
+}
